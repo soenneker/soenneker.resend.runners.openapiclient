@@ -51,7 +51,7 @@
         <PackageReference Include="Soenneker.Kiota.Util" Version="11.0.205" />
         <PackageReference Include="Soenneker.Managers.Runners" Version="11.0.2768" />
         <PackageReference Include="Soenneker.OpenApi.Fixer" Version="11.0.456" />
-        <PackageReference Include="Soenneker.Utils.Delay" Version="11.0.113" />
+        <PackageReference Include="Soenneker.Utils.Delay" Version="11.0.114" />
         <PackageReference Include="Soenneker.Utils.File.Download" Version="11.0.1877" />
         <PackageReference Include="Soenneker.Utils.Yaml" Version="11.0.267" />
     </ItemGroup>
